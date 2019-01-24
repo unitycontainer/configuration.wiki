@@ -1,5 +1,3 @@
-## Loading Configuration File Information into a Container
-
 Adding a Unity configuration section to a configuration file neither create an actual container nor configures it. You must create a Unity container instance, add `Unity.Configuration` extension to the container, read the configuration file, and load the configuration file information into the container.
 
 To load the configuration file information into a container, use the LoadConfiguration extension method on IUnityContainer. This interprets the default configuration file for your application, seeks the Unity configuration section, and configures the container. The LoadConfiguration extension method has several overloads.
